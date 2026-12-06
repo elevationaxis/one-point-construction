@@ -821,3 +821,16 @@ details summary{transition:color 0.2s ease, padding-left 0.2s cubic-bezier(.2,.8
 .home-page #contact{scroll-margin-top:100px;}
 @media(max-width:900px){.home-page .home-service-grid{grid-template-columns:repeat(2,minmax(0,1fr));}}
 @media(max-width:600px){.home-page .hero-content h1{font-size:clamp(2.2rem,9vw,3.4rem);}.home-page .hero-tagline{font-size:1rem;}.home-page .home-service-grid{gap:8px;margin:20px 0;}.home-page .home-service-grid a{padding:14px 12px;min-height:64px;font-size:.88rem;}.home-page .home-service-grid a:last-child{grid-column:1/-1;}}
+
+/* Mobile visual review refinements */
+.home-page .hero-line{display:block;}
+.home-page .brand img{width:200px;height:auto;max-width:none;}
+.home-page .foot-brand img{width:180px;height:auto;}
+.home-page .hero::before{background:linear-gradient(90deg,rgba(11,11,13,.92),rgba(11,11,13,.25));}
+.home-page .hero::after{display:none;}
+.home-page .hero-photo{display:none;}
+.home-page .home-project-grid{display:grid;grid-template-columns:1fr 1fr;gap:16px;margin-top:24px;}
+.home-page .home-project-grid figure{margin:0;}
+.home-page .home-project-grid img{width:100%;aspect-ratio:16/10;object-fit:cover;}
+.home-page .home-project-grid figcaption{padding:10px 0;color:#bfc2c7;font-size:.85rem;}
+@media(max-width:760px){.home-page .brand img{width:180px;max-width:55vw;height:auto;}.home-page .hero{display:flex;flex-direction:column;align-items:stretch;background-image:none!important;}.home-page .hero::before{display:none;}.home-page .hero-photo{display:block;aspect-ratio:16/9;background:url('img/hero.webp') center 60%/cover no-repeat;}.home-page .hero-content{padding:24px 0 30px;}.home-page .hero-content h1{font-size:clamp(1.9rem,8vw,3.2rem);text-transform:none;}.home-page .hero-content .wrap{padding:0 20px;}.home-page .section{padding:38px 0;}.home-page .section-head h2{font-size:1.65rem;}.home-page .pillars{margin-top:22px;gap:12px;}.home-page .pillar{padding:18px;}.home-page .home-project-grid{grid-template-columns:1fr;}.home-page{padding-bottom:0;}}
