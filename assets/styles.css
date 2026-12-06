@@ -844,3 +844,9 @@ details summary{transition:color 0.2s ease, padding-left 0.2s cubic-bezier(.2,.8
 .quote-grid textarea{resize:vertical;}.quote-wide{grid-column:1/-1;}.quote-note{font-size:.85rem;color:#bfc2c7;}.quote-note a{text-decoration:underline;}.quote-form button{min-height:48px;}
 @media(max-width:760px){.home-page .cred-strip .wrap{grid-template-columns:1fr 1fr;text-align:left;}.quote-form{padding:18px;margin:24px 16px 0;}.quote-grid{grid-template-columns:1fr;}.quote-form button{width:100%;}}
 @media(prefers-reduced-motion:reduce){html{scroll-behavior:auto;}*,*::before,*::after{animation-duration:.01ms!important;transition-duration:.01ms!important;}}
+
+/* Site-wide navigation and service anchors */
+.svc-head h2{font-size:1.4rem;margin:0;}.svc-card h3{font-size:1rem;color:#70d0ff;margin:0 0 10px;}.svc-card[id],.svc-head h2[id],#contact{scroll-margin-top:110px;}
+a:focus-visible,button:focus-visible,input:focus-visible,select:focus-visible,textarea:focus-visible,summary:focus-visible{outline:3px solid #8bd9ff;outline-offset:3px;}
+.app-form.quote-form{margin:20px 0 0;max-width:none;}.app-form.quote-form .quote-grid{display:grid;}
+@media(max-width:760px){.brand img{width:180px;height:auto;max-width:55vw;}.page-banner{padding:40px 20px 30px;}.section{padding:44px 0;}.svc-block{margin-bottom:32px;}.svc-card{padding:18px;}.app-form.quote-form{margin:16px 0 0;}}
