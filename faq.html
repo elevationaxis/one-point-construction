@@ -1,14 +1,11 @@
 <!DOCTYPE html>
 <html lang="en">
 <head>
-<!-- Google tag (gtag.js) -->
-<script async src="https://www.googletagmanager.com/gtag/js?id=G-626EQRL59Y"></script>
+<!-- Production-only analytics -->
 <script>
-  window.dataLayer = window.dataLayer || [];
-  function gtag(){dataLayer.push(arguments);}
-  gtag('js', new Date());
-
-  gtag('config', 'G-626EQRL59Y');
+if (['onepointconstruction.com','www.onepointconstruction.com'].includes(location.hostname)) {
+ window.dataLayer=window.dataLayer||[];function gtag(){dataLayer.push(arguments);}gtag('js',new Date());gtag('config','G-626EQRL59Y');const s=document.createElement('script');s.async=true;s.src='https://www.googletagmanager.com/gtag/js?id=G-626EQRL59Y';document.head.appendChild(s);
+}
 </script>
 
 <meta charset="UTF-8">
@@ -34,7 +31,7 @@
 <meta name="twitter:description" content="Answers about One Point Construction's services, licensing, quotes, and subcontractor partnerships.">
 <meta name="twitter:image" content="https://onepointconstruction.com/assets/img/cta-band.jpg">
 <link rel="icon" href="assets/img/logo-badge.png">
-<link rel="stylesheet" href="assets/styles.css">
+<link rel="stylesheet" href="assets/styles.css?v=siteops5">
 <script type="application/ld+json">
 {
   "@context":"https://schema.org",
@@ -109,7 +106,7 @@
   <span class="eyebrow">Get In Touch</span>
   <h2>Keep the Scope On Point.</h2>
   <p>Tell us about your project and we'll follow up with a customized estimate.</p>
-  <a class="btn btn-primary" href="mailto:David@onepointcs.com?subject=Requesting%20a%20Quote">Request a Quote</a>
+  <a class="btn btn-primary" href="/#contact">Request a Quote</a>
 </section>
 <footer>
   <div class="wrap">
