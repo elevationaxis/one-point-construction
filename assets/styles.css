@@ -805,3 +805,19 @@ details summary{transition:color 0.2s ease, padding-left 0.2s cubic-bezier(.2,.8
 @media (prefers-reduced-motion:reduce){
   *, *::before, *::after{scroll-behavior:auto !important; transition-duration:0.01ms !important; animation-duration:0.01ms !important;}
 }
+
+/* Homepage renovation: scoped to avoid changes to interior pages. */
+.home-page .hero-content h1{font-size:clamp(2.6rem,6vw,5.4rem);line-height:1.02;letter-spacing:-.025em;text-transform:none;max-width:1000px;overflow-wrap:normal;}
+.home-page .hero-tagline{max-width:590px;line-height:1.55;color:#f1f4f6;}
+.home-page .home-service-grid{display:grid;grid-template-columns:repeat(5,minmax(0,1fr));gap:12px;margin:28px 0;}
+.home-page .home-service-grid a{display:flex;align-items:center;justify-content:space-between;gap:12px;padding:22px 16px;background:#171b20;border:1px solid #353d46;border-top:3px solid #008dd2;color:#fff;text-decoration:none;font-weight:700;min-height:86px;}
+.home-page .home-service-grid a span:last-child{color:#70d0ff;}
+.home-page .home-service-grid a:hover,.home-page .home-service-grid a:focus-visible{border-color:#70d0ff;background:#222a32;}
+.home-page .home-work{background:#14181d;border-top:1px solid #353d46;}
+.home-page .home-work .section-head{margin-bottom:0;}
+.home-page .home-work .btn{margin-top:18px;}
+.home-page .btn-primary,.home-page .mobile-quote-bar{background:#006fa8;color:#fff;}
+.home-page a:focus-visible,.home-page summary:focus-visible{outline:3px solid #8bd9ff;outline-offset:4px;}
+.home-page #contact{scroll-margin-top:100px;}
+@media(max-width:900px){.home-page .home-service-grid{grid-template-columns:repeat(2,minmax(0,1fr));}}
+@media(max-width:600px){.home-page .hero-content h1{font-size:clamp(2.2rem,9vw,3.4rem);}.home-page .hero-tagline{font-size:1rem;}.home-page .home-service-grid{gap:8px;margin:20px 0;}.home-page .home-service-grid a{padding:14px 12px;min-height:64px;font-size:.88rem;}.home-page .home-service-grid a:last-child{grid-column:1/-1;}}
