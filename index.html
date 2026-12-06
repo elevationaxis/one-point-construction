@@ -35,7 +35,7 @@
 <meta name="twitter:image" content="https://onepointconstruction.com/assets/img/cta-band.jpg">
 <link rel="icon" href="assets/img/logo-badge.png">
 <link rel="preload" href="assets/img/hero.webp" as="image" type="image/webp" fetchpriority="high">
-<link rel="stylesheet" href="assets/styles.css?v=ec6cd5e">
+<link rel="stylesheet" href="assets/styles.css?v=siteops4">
 <script type="application/ld+json">
 {
   "@context":"https://schema.org",
@@ -98,7 +98,7 @@
   <div class="hero-photo" aria-hidden="true"></div>
   <div class="hero-content">
     <div class="wrap">
-      <span class="eyebrow">One Point Construction</span>
+      
       <h1><span class="hero-line">Commercial</span> <span class="hero-line">+ Multifamily.</span> <span class="accent hero-line">On Point.</span></h1>
       <p class="hero-tagline">Roofing, siding, gutters, interior finishes and painting. One point of contact from start to finish.</p>
       <div class="hero-cta">
@@ -109,14 +109,7 @@
   </div>
 </section>
 
-<div class="cred-strip">
-  <div class="wrap">
-    <span>Founded 2016</span><span class="sep">&#9670;</span>
-    <span>25+ Years Leadership Experience</span><span class="sep">&#9670;</span>
-    <span>Licensed &amp; Insured</span><span class="sep">&#9670;</span>
-    <span>IN / OH / OK / GA / FL &mdash; Regional Roots, National Reach</span>
-  </div>
-</div>
+<div class="cred-strip"><div class="wrap"><span>Founded 2016</span><span>25+ years leadership experience</span><span>Licensed &amp; insured</span><span>Serving five states</span></div></div>
 
 <main id="main-content">
 <section class="section home-services">
@@ -177,7 +170,20 @@
   <span class="eyebrow">Get In Touch</span>
   <h2>Let’s talk about your next project.</h2>
   <p>Tell us about your project and we'll follow up with a customized estimate.</p>
-  <a class="btn btn-primary" href="mailto:David@onepointcs.com?subject=Requesting%20a%20Quote">Request a Quote</a>
+  <form class="quote-form" name="project-inquiry" method="POST" data-netlify="true" netlify-honeypot="bot-field" action="/thank-you.html">
+<input type="hidden" name="form-name" value="project-inquiry">
+<p hidden><label>Leave blank <input name="bot-field"></label></p>
+<div class="quote-grid">
+<label>Name <input name="name" autocomplete="name" required></label>
+<label>Company <input name="company" autocomplete="organization"></label>
+<label>Email <input type="email" name="email" autocomplete="email" required></label>
+<label>Phone (optional) <input type="tel" name="phone" autocomplete="tel"></label>
+<label>Project location <input name="location"></label>
+<label>Service <select name="service"><option value="">Select a service</option><option>Roofing</option><option>Siding</option><option>Gutters</option><option>Interior finishes</option><option>Painting</option><option>Multiple trades / other</option></select></label>
+<label class="quote-wide">Project details <textarea name="details" rows="5" required></textarea></label>
+</div><p class="quote-note">We use your information to respond to your inquiry. <a href="privacy-policy.html">Privacy policy</a>.</p>
+<button class="btn btn-primary" type="submit">Send Project Inquiry</button>
+<p class="quote-note">Prefer email? <a href="mailto:David@onepointcs.com">David@onepointcs.com</a></p></form>
 </section>
 </main>
 <footer>
