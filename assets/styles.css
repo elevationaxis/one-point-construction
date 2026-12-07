@@ -860,3 +860,6 @@ a:focus-visible,button:focus-visible,input:focus-visible,select:focus-visible,te
 .home-page .hero-content{margin-top:-16px;padding-top:12px;}
 .home-page .home-testimonials .testimonial-grid{grid-template-columns:1fr;}
 }
+
+/* Unified cinematic hero: retain authentic project photography */
+@media(max-width:760px){.home-page .hero{position:relative;display:flex;min-height:0;align-items:stretch;background-image:url('img/hero.webp')!important;background-size:cover;background-position:58% center;}.home-page .hero-photo{display:none;}.home-page .hero::before{display:block;position:absolute;inset:0;background:linear-gradient(180deg,rgba(11,11,13,.18) 0%,rgba(11,11,13,.78) 30%,rgba(11,11,13,.94) 65%,#0b0b0d 100%);}.home-page .hero-content{margin:0;padding:112px 0 32px;}.home-page .hero-content h1{font-size:clamp(1.75rem,7.5vw,2.9rem);line-height:1.12;}.home-page .hero-content .eyebrow{font-size:.69rem;letter-spacing:.08em;}.home-page .hero-cta{gap:10px;}.home-page .hero-cta .btn{padding:13px 14px;}}
