@@ -874,3 +874,9 @@ a:focus-visible,button:focus-visible,input:focus-visible,select:focus-visible,te
 .home-page .hero-content .eyebrow{display:block;margin-bottom:16px;letter-spacing:.09em;}
 .home-page .hero-tagline{max-width:510px;font-size:1rem;}
 @media(max-width:760px){.home-page .hero{display:flex;flex-direction:column;}.home-page .hero-photo{position:relative;inset:auto;order:2;z-index:0;aspect-ratio:16/8;clip-path:polygon(0 15%,100% 0,100% 100%,0 100%);background:linear-gradient(155deg,rgba(0,111,168,.25),transparent 50%),url('img/gallery-recent-01.webp') center/cover no-repeat;border-bottom:4px solid #008dd2;}.home-page .hero-content{order:1;padding:30px 0 12px;}.home-page .hero-content h1{font-size:clamp(1.85rem,7.6vw,3rem);line-height:1.1;}.home-page .hero-content .eyebrow{font-size:.65rem;line-height:1.5;}.home-page .hero-tagline{font-size:.95rem;line-height:1.5;}.home-page .hero-cta{margin-top:20px;}.home-page .hero-content .wrap{padding:0 20px;}}
+
+/* Refined typography and compact hero */
+.home-page .hero-content h1{font-family:'Exo 2',sans-serif;font-weight:600;letter-spacing:-.025em;text-shadow:none;}
+.home-page .hero-tagline{font-family:'Raleway',sans-serif;font-weight:500;letter-spacing:0;line-height:1.6;}
+.home-page .hero-content .eyebrow{font-weight:600;}
+@media(max-width:760px){.home-page .hero-content h1{font-size:clamp(1.8rem,7.4vw,2.8rem);}.home-page .hero-content{padding-top:24px;}.home-page .hero-tagline{margin-bottom:18px;}.home-page .hero-cta{margin-top:12px;}.home-page .hero-photo{background-position:center 32%;}}
