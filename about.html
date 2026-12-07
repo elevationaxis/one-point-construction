@@ -1,14 +1,11 @@
 <!DOCTYPE html>
 <html lang="en">
 <head>
-<!-- Google tag (gtag.js) -->
-<script async src="https://www.googletagmanager.com/gtag/js?id=G-626EQRL59Y"></script>
+<!-- Production-only analytics -->
 <script>
-  window.dataLayer = window.dataLayer || [];
-  function gtag(){dataLayer.push(arguments);}
-  gtag('js', new Date());
-
-  gtag('config', 'G-626EQRL59Y');
+if (['onepointconstruction.com','www.onepointconstruction.com'].includes(location.hostname)) {
+ window.dataLayer=window.dataLayer||[];function gtag(){dataLayer.push(arguments);}gtag('js',new Date());gtag('config','G-626EQRL59Y');const s=document.createElement('script');s.async=true;s.src='https://www.googletagmanager.com/gtag/js?id=G-626EQRL59Y';document.head.appendChild(s);
+}
 </script>
 
 <meta charset="UTF-8">
@@ -34,19 +31,19 @@
 <meta name="twitter:description" content="Commercial and multifamily construction built on precision, experience, and trusted partnerships.">
 <meta name="twitter:image" content="https://onepointconstruction.com/assets/img/cta-band.jpg">
 <link rel="icon" href="assets/img/logo-badge.png">
-<link rel="stylesheet" href="assets/styles.css">
+<link rel="stylesheet" href="assets/styles.css?v=siteops21">
 </head>
 <body>
 <header>
   <div class="nav-inner">
     <a class="brand" href="index.html">
-      <img src="assets/img/logo-lockup.webp" alt="One Point Construction" width="900" height="298">
+      <img src="assets/img/one-point-horizontal.webp" alt="One Point Construction" width="540" height="176">
     </a>
     <nav class="links">
       <a href="about.html" class="active">About</a>
       <a href="services.html">Services</a>
       <a href="team.html">Team</a>
-      <a href="gallery.html">Gallery</a>
+      <a href="gallery.html">Gallery</a><a href="testimonials.html">Testimonials</a>
       <a href="careers.html">Careers</a>
       <a href="contractors.html">Contractors</a>
       <a href="faq.html">FAQ</a>
@@ -54,11 +51,12 @@
     <details class="mobile-menu">
       <summary aria-label="Open site navigation"><span class="mobile-menu-icon" aria-hidden="true">☰</span><span class="mobile-menu-label">Menu</span></summary>
       <nav class="mobile-menu-panel" aria-label="Mobile navigation">
-        <a href="about.html">About</a><a href="services.html">Services</a><a href="team.html">Team</a><a href="gallery.html">Gallery</a><a href="careers.html">Careers</a><a href="contractors.html">Contractors</a><a href="faq.html">FAQ</a>
+        <a href="about.html">About</a><a href="services.html">Services</a><a href="team.html">Team</a><a href="gallery.html">Gallery</a><a href="testimonials.html">Testimonials</a><a href="careers.html">Careers</a><a href="contractors.html">Contractors</a><a href="faq.html">FAQ</a>
       </nav>
     </details>
   </div>
 </header>
+<main id="main-content">
 <section class="page-banner hex-bg">
   <div class="wrap">
     <a class="back-home" href="index.html">← Back to Home</a>
@@ -115,30 +113,31 @@
   <span class="eyebrow">Get In Touch</span>
   <h2>Keep the Scope On Point.</h2>
   <p>Tell us about your project and we'll follow up with a customized estimate.</p>
-  <a class="btn btn-primary" href="mailto:David@onepointcs.com?subject=Requesting%20a%20Quote">Request a Quote</a>
+  <a class="btn btn-primary" href="/#contact">Request a Quote</a>
 </section>
+</main>
 <footer>
   <div class="wrap">
     <div class="foot-grid">
       <div class="foot-brand">
-        <img src="assets/img/logo-lockup.webp" alt="One Point Construction" width="900" height="298" loading="lazy" decoding="async">
+        <img src="assets/img/one-point-stacked.webp" alt="One Point Construction" width="359" height="360" loading="lazy" decoding="async">
         <p>Commercial + Multifamily / On Point. Licensed &amp; insured. Regional roots, national reach.</p>
       </div>
       <div class="foot-col">
-        <h5>Company</h5>
+        <h2>Company</h2>
         <a href="about.html">About</a>
         <a href="services.html">Services</a>
         <a href="team.html">Team</a>
-        <a href="gallery.html">Gallery</a>
+        <a href="gallery.html">Gallery</a><a href="testimonials.html">Testimonials</a>
       </div>
       <div class="foot-col">
-        <h5>Work With Us</h5>
+        <h2>Work With Us</h2>
         <a href="careers.html">Careers</a>
         <a href="contractors.html">Contractors</a>
         <a href="faq.html">FAQ</a>
       </div>
       <div class="foot-col">
-        <h5>Contact</h5>
+        <h2>Contact</h2>
         <a href="mailto:David@onepointcs.com">David@onepointcs.com</a>
       </div>
     </div>

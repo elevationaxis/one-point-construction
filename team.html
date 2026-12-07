@@ -1,14 +1,11 @@
 <!DOCTYPE html>
 <html lang="en">
 <head>
-<!-- Google tag (gtag.js) -->
-<script async src="https://www.googletagmanager.com/gtag/js?id=G-626EQRL59Y"></script>
+<!-- Production-only analytics -->
 <script>
-  window.dataLayer = window.dataLayer || [];
-  function gtag(){dataLayer.push(arguments);}
-  gtag('js', new Date());
-
-  gtag('config', 'G-626EQRL59Y');
+if (['onepointconstruction.com','www.onepointconstruction.com'].includes(location.hostname)) {
+ window.dataLayer=window.dataLayer||[];function gtag(){dataLayer.push(arguments);}gtag('js',new Date());gtag('config','G-626EQRL59Y');const s=document.createElement('script');s.async=true;s.src='https://www.googletagmanager.com/gtag/js?id=G-626EQRL59Y';document.head.appendChild(s);
+}
 </script>
 
 <meta charset="UTF-8">
@@ -34,19 +31,20 @@
 <meta name="twitter:description" content="Meet the people guiding commercial and multifamily projects from estimating through delivery.">
 <meta name="twitter:image" content="https://onepointconstruction.com/assets/img/cta-band.jpg">
 <link rel="icon" href="assets/img/logo-badge.png">
-<link rel="stylesheet" href="assets/styles.css">
+<link rel="stylesheet" href="assets/styles.css?v=siteops21">
+<style>.family-story{margin:3rem 0;padding:clamp(1rem,4vw,3rem);border:1px solid #008dd255;border-radius:12px;background:#14191f;color:#f5f5f5}.family-story-photos{display:grid;grid-template-columns:1fr 1fr;gap:1rem;align-items:start;max-width:850px;margin:0 auto 2rem}.family-story-photos figure{margin:0}.family-story-photos img{display:block;width:100%;height:auto;border-radius:6px}.family-story-photos figcaption{padding:.7rem 0;color:#58b9ef;font-weight:700;text-transform:uppercase;letter-spacing:.15em}.family-story-copy{max-width:720px;margin:auto}.family-story-close{color:#58b9ef;font-size:1.2rem;margin-top:1.5rem}@media(max-width:600px){.family-story-photos{grid-template-columns:1fr}}</style>
 </head>
 <body>
 <header>
   <div class="nav-inner">
     <a class="brand" href="index.html">
-      <img src="assets/img/logo-lockup.webp" alt="One Point Construction" width="900" height="298">
+      <img src="assets/img/one-point-horizontal.webp" alt="One Point Construction" width="540" height="176">
     </a>
     <nav class="links">
       <a href="about.html">About</a>
       <a href="services.html">Services</a>
       <a href="team.html" class="active">Team</a>
-      <a href="gallery.html">Gallery</a>
+      <a href="gallery.html">Gallery</a><a href="testimonials.html">Testimonials</a>
       <a href="careers.html">Careers</a>
       <a href="contractors.html">Contractors</a>
       <a href="faq.html">FAQ</a>
@@ -54,11 +52,12 @@
     <details class="mobile-menu">
       <summary aria-label="Open site navigation"><span class="mobile-menu-icon" aria-hidden="true">☰</span><span class="mobile-menu-label">Menu</span></summary>
       <nav class="mobile-menu-panel" aria-label="Mobile navigation">
-        <a href="about.html">About</a><a href="services.html">Services</a><a href="team.html">Team</a><a href="gallery.html">Gallery</a><a href="careers.html">Careers</a><a href="contractors.html">Contractors</a><a href="faq.html">FAQ</a>
+        <a href="about.html">About</a><a href="services.html">Services</a><a href="team.html">Team</a><a href="gallery.html">Gallery</a><a href="testimonials.html">Testimonials</a><a href="careers.html">Careers</a><a href="contractors.html">Contractors</a><a href="faq.html">FAQ</a>
       </nav>
     </details>
   </div>
 </header>
+<main id="main-content">
 <section class="page-banner hex-bg">
   <div class="wrap">
     <a class="back-home" href="index.html">← Back to Home</a>
@@ -178,36 +177,8 @@
       </div>
     </article>
 
-    <section class="partner-testimonials" aria-labelledby="partner-testimonials-title">
-      <div class="section-head center">
-        <span class="eyebrow">Trusted by Project Partners</span>
-        <h2 id="partner-testimonials-title">What Partners Say</h2>
-        <p>The work matters. So does the way a team communicates, solves problems, and follows through.</p>
-      </div>
-      <div class="testimonial-grid">
-        <figure class="testimonial-card">
-          <blockquote>
-            <p>&ldquo;I have worked with One Point Construction Services on numerous projects over the past decade, and they have consistently been one of the best subcontractors I have had the opportunity to work with. Their performance, professionalism, and commitment to project success are the reason I continue to seek opportunities to work with them whenever possible.</p>
-            <p>Many factors influence subcontractor selection, but One Point consistently separates itself through exceptional field leadership, attention to detail, responsiveness, and a true team-oriented approach. Their management team does not simply execute the work. They actively engage in identifying solutions, resolving challenges, and helping move projects forward when issues arise. Whether addressing design questions, coordinating repairs, working through complex detailing, or responding to unforeseen field conditions, they approach every situation with a problem-solving mindset and a willingness to do what is best for the project.</p>
-            <p>The quality of their workmanship is matched by their communication and follow-through. They are proactive, dependable, and take pride in delivering a finished product the right way. One Point has become a trusted partner on our projects, and I would not hesitate to recommend them to any owner, developer, or general contractor looking for a subcontractor that genuinely functions as part of the project team.&rdquo;</p>
-          </blockquote>
-          <figcaption>
-            <strong>Jeremiah Cox</strong>
-            <span>Senior Project Manager</span>
-            <span>Midas Building Group</span>
-          </figcaption>
-        </figure>
-        <figure class="testimonial-card">
-          <blockquote>
-            <p>&ldquo;Over the past four years, I&rsquo;ve found the One Point Construction team to be a fair, honest, and reliable trade partner. During the Chatham Hills Apartments&rsquo; siding project, the original plans specified materials that were not approved / readily available in the Indianapolis market. With the help of David&rsquo;s team and our manufacturing partner, we were able to develop a more efficient ventilated soffit system. Their creativity helped protect the long-term integrity of the roof system while keeping the project aligned with the general contractor&rsquo;s timeline. I would confidently recommend One Point to any general contractor looking for a dependable and solutions-oriented subcontractor.&rdquo;</p>
-          </blockquote>
-          <figcaption>
-            <strong>Andrew Scheumann</strong>
-            <span>QXO</span>
-          </figcaption>
-        </figure>
-      </div>
-    </section>
+    <section class="family-story" aria-labelledby="family-story-title"><div class="section-head center"><span class="eyebrow">Shared roots</span><h2 id="family-story-title">Built on More Than Business.</h2></div><div class="family-story-photos"><figure><img src="assets/img/IMG_4586.jpeg" alt="Three cousins together during childhood" width="1179" height="1060" loading="lazy" decoding="async"><figcaption>Then</figcaption></figure><figure><img src="assets/img/IMG_4585.jpeg" alt="Three cousins together years later" width="992" height="1500" loading="lazy" decoding="async"><figcaption>Now</figcaption></figure></div><div class="family-story-copy"><p>Long before there were businesses, brands, job sites and big ambitions, there were three cousins who were each other's first best friends.</p><p>David, Mikey and Brittany grew up together, sharing a childhood that laid the foundation for a lifelong bond.</p><p>As life unfolded, each pursued their own path, developing different strengths, skills and ambitions. Years later, those paths began to intersect in ways none of them could have imagined as kids.</p><p>When Brittany began building Elevation Axis, David believed in her potential and gave her an opportunity to turn her curiosity and determination into something meaningful.</p><p>Today, David, Mikey and Brittany have the opportunity to support one another's growth, celebrate each other's accomplishments and contribute their individual strengths to something bigger.</p><p>What makes this chapter special isn't simply the businesses they're building. It's who they get to build alongside.</p><p>At One Point, strong relationships aren't just a business philosophy. They're deeply rooted in who we are.</p><p class="family-story-close"><strong>Different paths. Shared roots. Still building together.</strong></p></div></section>
+<section class="partner-testimonials"><div class="section-head center"><span class="eyebrow">Trusted by Project Partners</span><h2>What Partners Say</h2><p>Read feedback from the people we work with.</p><a class="btn btn-outline" href="testimonials.html">Read Partner Testimonials</a></div></section>
 
     <div class="team-cta">
       <div>
@@ -223,30 +194,31 @@
   <span class="eyebrow">Get In Touch</span>
   <h2>Keep the Scope On Point.</h2>
   <p>Tell us about your project and we'll follow up with a customized estimate.</p>
-  <a class="btn btn-primary" href="mailto:David@onepointcs.com?subject=Requesting%20a%20Quote">Request a Quote</a>
+  <a class="btn btn-primary" href="/#contact">Request a Quote</a>
 </section>
+</main>
 <footer>
   <div class="wrap">
     <div class="foot-grid">
       <div class="foot-brand">
-        <img src="assets/img/logo-lockup.webp" alt="One Point Construction" width="900" height="298" loading="lazy" decoding="async">
+        <img src="assets/img/one-point-stacked.webp" alt="One Point Construction" width="359" height="360" loading="lazy" decoding="async">
         <p>Commercial + Multifamily / On Point. Licensed &amp; insured. Regional roots, national reach.</p>
       </div>
       <div class="foot-col">
-        <h5>Company</h5>
+        <h2>Company</h2>
         <a href="about.html">About</a>
         <a href="services.html">Services</a>
         <a href="team.html">Team</a>
-        <a href="gallery.html">Gallery</a>
+        <a href="gallery.html">Gallery</a><a href="testimonials.html">Testimonials</a>
       </div>
       <div class="foot-col">
-        <h5>Work With Us</h5>
+        <h2>Work With Us</h2>
         <a href="careers.html">Careers</a>
         <a href="contractors.html">Contractors</a>
         <a href="faq.html">FAQ</a>
       </div>
       <div class="foot-col">
-        <h5>Contact</h5>
+        <h2>Contact</h2>
         <a href="mailto:David@onepointcs.com">David@onepointcs.com</a>
       </div>
     </div>

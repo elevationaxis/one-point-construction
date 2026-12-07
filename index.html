@@ -1,14 +1,11 @@
 <!DOCTYPE html>
 <html lang="en">
 <head>
-<!-- Google tag (gtag.js) -->
-<script async src="https://www.googletagmanager.com/gtag/js?id=G-626EQRL59Y"></script>
+<!-- Production-only analytics -->
 <script>
-  window.dataLayer = window.dataLayer || [];
-  function gtag(){dataLayer.push(arguments);}
-  gtag('js', new Date());
-
-  gtag('config', 'G-626EQRL59Y');
+if (['onepointconstruction.com','www.onepointconstruction.com'].includes(location.hostname)) {
+ window.dataLayer=window.dataLayer||[];function gtag(){dataLayer.push(arguments);}gtag('js',new Date());gtag('config','G-626EQRL59Y');const s=document.createElement('script');s.async=true;s.src='https://www.googletagmanager.com/gtag/js?id=G-626EQRL59Y';document.head.appendChild(s);
+}
 </script>
 
 <meta charset="UTF-8">
@@ -21,7 +18,7 @@
 <meta property="og:type" content="website">
 <meta property="og:site_name" content="One Point Construction">
 <meta property="og:title" content="Commercial &amp; Multifamily Contractor | One Point Construction">
-<meta property="og:description" content="Commercial and multifamily construction delivered with precision, professionalism, and one point of contact.">
+<meta property="og:description" content="Big projects. Strong relationships. One Point of accountability. Commercial and multifamily construction across five states.">
 <meta property="og:url" content="https://onepointconstruction.com/">
 <meta property="og:image" content="https://onepointconstruction.com/assets/img/cta-band.jpg">
 <meta property="og:image:secure_url" content="https://onepointconstruction.com/assets/img/cta-band.jpg">
@@ -31,11 +28,12 @@
 <meta property="og:image:alt" content="One Point Construction — Commercial and Multifamily Contractor">
 <meta name="twitter:card" content="summary_large_image">
 <meta name="twitter:title" content="Commercial &amp; Multifamily Contractor | One Point Construction">
-<meta name="twitter:description" content="Commercial and multifamily construction delivered with precision, professionalism, and one point of contact.">
+<meta name="twitter:description" content="Big projects. Strong relationships. One Point of accountability. Commercial and multifamily construction across five states.">
 <meta name="twitter:image" content="https://onepointconstruction.com/assets/img/cta-band.jpg">
 <link rel="icon" href="assets/img/logo-badge.png">
-<link rel="preload" href="assets/img/hero.webp" as="image" type="image/webp" fetchpriority="high">
-<link rel="stylesheet" href="assets/styles.css">
+<link rel="preload" href="assets/img/gallery-recent-01-mobile-2x.webp" as="image" type="image/webp" media="(max-width: 760px)" fetchpriority="high">
+<link rel="preload" href="assets/img/gallery-recent-01.webp" as="image" type="image/webp" media="(min-width: 761px)" fetchpriority="high">
+<link rel="stylesheet" href="assets/styles.css?v=siteops21">
 <script type="application/ld+json">
 {
   "@context":"https://schema.org",
@@ -46,7 +44,7 @@
       "name":"One Point Construction",
       "url":"https://onepointconstruction.com/",
       "logo":{"@type":"ImageObject","url":"https://onepointconstruction.com/assets/img/logo-badge.png"},
-      "image":"https://onepointconstruction.com/assets/img/hero.jpg",
+      "image":"https://onepointconstruction.com/assets/img/gallery-recent-01.webp",
       "description":"Commercial and multifamily construction contractor serving projects across Indiana, Ohio, Oklahoma, Georgia, and Florida.",
       "email":"David@onepointcs.com",
       "foundingDate":"2016",
@@ -71,17 +69,17 @@
 }
 </script>
 </head>
-<body>
+<body class="home-page">
 <header>
   <div class="nav-inner">
     <a class="brand" href="index.html">
-      <img src="assets/img/logo-lockup.webp" alt="One Point Construction" width="900" height="298">
+      <img src="assets/img/one-point-horizontal.webp" alt="One Point Construction" width="540" height="176">
     </a>
     <nav class="links">
       <a href="about.html">About</a>
       <a href="services.html">Services</a>
       <a href="team.html">Team</a>
-      <a href="gallery.html">Gallery</a>
+      <a href="gallery.html">Gallery</a><a href="testimonials.html">Testimonials</a>
       <a href="careers.html">Careers</a>
       <a href="contractors.html">Contractors</a>
       <a href="faq.html">FAQ</a>
@@ -89,17 +87,19 @@
     <details class="mobile-menu">
       <summary aria-label="Open site navigation"><span class="mobile-menu-icon" aria-hidden="true">☰</span><span class="mobile-menu-label">Menu</span></summary>
       <nav class="mobile-menu-panel" aria-label="Mobile navigation">
-        <a href="about.html">About</a><a href="services.html">Services</a><a href="team.html">Team</a><a href="gallery.html">Gallery</a><a href="careers.html">Careers</a><a href="contractors.html">Contractors</a><a href="faq.html">FAQ</a>
+        <a href="about.html">About</a><a href="services.html">Services</a><a href="team.html">Team</a><a href="gallery.html">Gallery</a><a href="testimonials.html">Testimonials</a><a href="careers.html">Careers</a><a href="contractors.html">Contractors</a><a href="faq.html">FAQ</a>
       </nav>
     </details>
   </div>
 </header>
-<section id="home" class="hero" style="background-image:url('assets/img/hero.webp');">
+<section id="home" class="hero" style="background-image:url('assets/img/gallery-recent-01.webp');">
+  <div class="hero-photo" aria-hidden="true"><picture><source media="(max-width: 760px)" srcset="assets/img/gallery-recent-01-mobile-2x.webp"><img src="assets/img/gallery-recent-01.webp" alt="" width="1320" height="936" fetchpriority="high" loading="eager"></picture></div>
   <div class="hero-content">
     <div class="wrap">
-      <span class="eyebrow">Commercial + Multifamily Contractor</span>
-      <h1>ONE POINT<br><span class="accent">CONSTRUCTION</span></h1>
-      <p class="hero-tagline">Commercial + Multifamily / On Point.</p>
+      
+      <span class="eyebrow" style="color:#e1e4e8">Commercial &amp; Multifamily Construction</span>
+      <h1><span class="hero-line">Big projects.</span> <span class="hero-line">Strong relationships.</span> <span class="accent hero-line">One Point of accountability.</span></h1>
+      <p class="hero-tagline">Multiple trades. Experienced leadership. Dependable execution from start to finish.</p>
       <div class="hero-cta">
         <a class="btn btn-primary" href="#contact">Request a Quote</a>
         <a class="btn btn-outline" href="gallery.html">View Our Work</a>
@@ -108,15 +108,18 @@
   </div>
 </section>
 
-<div class="cred-strip">
-  <div class="wrap">
-    <span>Founded 2016</span><span class="sep">&#9670;</span>
-    <span>25+ Years Leadership Experience</span><span class="sep">&#9670;</span>
-    <span>Licensed &amp; Insured</span><span class="sep">&#9670;</span>
-    <span>IN / OH / OK / GA / FL &mdash; Regional Roots, National Reach</span>
-  </div>
-</div>
+<div class="cred-strip"><div class="wrap"><span>Founded 2016</span><span>25+ years leadership experience</span><span>Licensed &amp; insured</span><span>IN · OH · OK · GA · FL</span></div></div>
 
+<main id="main-content">
+<section class="section home-services">
+  <div class="wrap">
+    <div class="section-head"><span class="eyebrow">What we do</span><h2>Multiple trades. One point of contact.</h2><p>Exterior and interior construction for commercial and multifamily properties.</p></div>
+    <div class="home-service-grid"><a href="services.html#roofing"><span>Roofing</span><span aria-hidden="true">↗</span></a><a href="services.html#siding"><span>Siding</span><span aria-hidden="true">↗</span></a><a href="services.html#gutters"><span>Gutters</span><span aria-hidden="true">↗</span></a><a href="services.html#interior"><span>Interior finishes</span><span aria-hidden="true">↗</span></a><a href="services.html#painting"><span>Painting</span><span aria-hidden="true">↗</span></a></div>
+    <a class="btn btn-outline" href="services.html">Explore Our Services</a>
+  </div>
+</section>
+<section class="section home-work"><div class="wrap"><div class="section-head"><span class="eyebrow">Our work</span><h2>See One Point in the field.</h2><p>Explore our commercial and multifamily project gallery.</p><a class="btn btn-outline" href="gallery.html">View Project Gallery</a></div><div class="home-project-grid"><figure><img src="assets/img/gallery-recent-01.webp" srcset="assets/img/gallery-recent-01-mobile.webp 400w, assets/img/gallery-recent-01-mobile-2x.webp 800w, assets/img/gallery-recent-01.webp 1320w" sizes="(max-width: 760px) 92vw, 45vw" alt="Multifamily exterior in Canal Winchester, Ohio" width="1320" height="936" loading="lazy" decoding="async"><figcaption>Canal Winchester, Ohio</figcaption></figure><figure><img src="assets/img/gallery-5.webp" srcset="assets/img/gallery-5-mobile.webp 400w, assets/img/gallery-5-mobile-2x.webp 800w, assets/img/gallery-5.webp 1100w" sizes="(max-width: 760px) 92vw, 45vw" alt="Completed multi-building community" width="1100" height="618" loading="lazy" decoding="async"><figcaption>Multifamily community · Partnered project</figcaption></figure></div></div></section>
+<section class="section home-testimonials" aria-labelledby="home-testimonials-title"><div class="wrap"><div class="section-head"><span class="eyebrow">Trusted by project partners</span><h2 id="home-testimonials-title">What our partners say.</h2></div><div class="testimonial-grid"><figure class="testimonial-card"><blockquote><p>&ldquo;The quality of their workmanship is matched by their communication and follow-through. They are proactive, dependable, and take pride in delivering a finished product the right way.&rdquo;</p></blockquote><figcaption><strong>Jeremiah Cox</strong><span>Senior Project Manager</span><span>Midas Building Group</span></figcaption></figure><figure class="testimonial-card"><blockquote><p>&ldquo;I would confidently recommend One Point to any general contractor looking for a dependable and solutions-oriented subcontractor.&rdquo;</p></blockquote><figcaption><strong>Andrew Scheumann</strong><span>QXO</span></figcaption></figure></div><p style="margin-top:24px"><a class="btn btn-outline" href="testimonials.html">Read Full Testimonials</a></p></div></section>
 <section class="section hex-bg">
   <div class="wrap">
     <div class="section-head">
@@ -162,37 +165,50 @@
   </div>
 </section>
 
-<div class="cta-band">
-  <img src="assets/img/cta-band.webp" alt="One Point Construction — Keep the Scope On Point." width="1600" height="900" loading="lazy" decoding="async">
-</div>
+
 <section id="contact" class="contact-cta">
   <span class="eyebrow">Get In Touch</span>
-  <h2>Keep the Scope On Point.</h2>
+  <h2>Let’s talk about your next project.</h2>
   <p>Tell us about your project and we'll follow up with a customized estimate.</p>
-  <a class="btn btn-primary" href="mailto:David@onepointcs.com?subject=Requesting%20a%20Quote">Request a Quote</a>
+  <!-- Project inquiry: Netlify form detection enabled -->
+<form class="quote-form" name="project-inquiry" method="POST" data-netlify="true" netlify-honeypot="bot-field" action="/thank-you.html">
+<input type="hidden" name="form-name" value="project-inquiry">
+<p hidden><label>Leave blank <input name="bot-field"></label></p>
+<div class="quote-grid">
+<label>Name <input name="name" autocomplete="name" required></label>
+<label>Company <input name="company" autocomplete="organization"></label>
+<label>Email <input type="email" name="email" autocomplete="email" required></label>
+<label>Phone (optional) <input type="tel" name="phone" autocomplete="tel"></label>
+<label>Project location <input name="location"></label>
+<label>Service <select name="service"><option value="">Select a service</option><option>Roofing</option><option>Siding</option><option>Gutters</option><option>Interior finishes</option><option>Painting</option><option>Multiple trades / other</option></select></label>
+<label class="quote-wide">Project details <textarea name="details" rows="5" required></textarea></label>
+</div><p class="quote-note">We use your information to respond to your inquiry. <a href="privacy-policy.html">Privacy policy</a>.</p>
+<button class="btn btn-primary" type="submit">Send Project Inquiry</button>
+<p class="quote-note">Prefer email? <a href="mailto:David@onepointcs.com">David@onepointcs.com</a></p></form>
 </section>
+</main>
 <footer>
   <div class="wrap">
     <div class="foot-grid">
       <div class="foot-brand">
-        <img src="assets/img/logo-lockup.webp" alt="One Point Construction" width="900" height="298" loading="lazy" decoding="async">
+        <img src="assets/img/one-point-stacked.webp" alt="One Point Construction" width="359" height="360" loading="lazy" decoding="async">
         <p>Commercial + Multifamily / On Point. Licensed &amp; insured. Regional roots, national reach.</p>
       </div>
       <div class="foot-col">
-        <h5>Company</h5>
+        <h2>Company</h2>
         <a href="about.html">About</a>
         <a href="services.html">Services</a>
         <a href="team.html">Team</a>
-        <a href="gallery.html">Gallery</a>
+        <a href="gallery.html">Gallery</a><a href="testimonials.html">Testimonials</a>
       </div>
       <div class="foot-col">
-        <h5>Work With Us</h5>
+        <h2>Work With Us</h2>
         <a href="careers.html">Careers</a>
         <a href="contractors.html">Contractors</a>
         <a href="faq.html">FAQ</a>
       </div>
       <div class="foot-col">
-        <h5>Contact</h5>
+        <h2>Contact</h2>
         <a href="mailto:David@onepointcs.com">David@onepointcs.com</a>
       </div>
     </div>
@@ -205,6 +221,6 @@
     </div>
   </div>
 </footer>
-<a class="mobile-quote-bar" href="#contact" aria-label="Request a quote from One Point Construction"><span>Have a project in mind?</span><strong>Request a Quote <span aria-hidden="true">→</span></strong></a>
+
 </body>
 </html>
