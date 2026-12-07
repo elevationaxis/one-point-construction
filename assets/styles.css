@@ -850,3 +850,13 @@ details summary{transition:color 0.2s ease, padding-left 0.2s cubic-bezier(.2,.8
 a:focus-visible,button:focus-visible,input:focus-visible,select:focus-visible,textarea:focus-visible,summary:focus-visible{outline:3px solid #8bd9ff;outline-offset:3px;}
 .app-form.quote-form{margin:20px 0 0;max-width:none;}.app-form.quote-form .quote-grid{display:grid;}
 @media(max-width:760px){.brand img{width:180px;height:auto;max-width:55vw;}.page-banner{padding:40px 20px 30px;}.section{padding:44px 0;}.svc-block{margin-bottom:32px;}.svc-card{padding:18px;}.app-form.quote-form{margin:16px 0 0;}}
+
+/* Final mobile hero composition */
+.home-page .home-testimonials .testimonial-grid{grid-template-columns:repeat(2,minmax(0,1fr));align-items:stretch;}
+.home-page .home-testimonials .testimonial-card{display:flex;flex-direction:column;justify-content:space-between;}
+@media(max-width:760px){
+.home-page .nav-inner{padding-top:7px;padding-bottom:7px;}
+.home-page .hero-photo{position:relative;aspect-ratio:16/9;background-image:linear-gradient(to bottom,transparent 62%,#0b0b0d 100%),url('img/hero.webp');background-position:center,center 60%;background-size:cover;}
+.home-page .hero-content{margin-top:-16px;padding-top:12px;}
+.home-page .home-testimonials .testimonial-grid{grid-template-columns:1fr;}
+}
