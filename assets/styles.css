@@ -252,7 +252,7 @@ nav.links a:hover::after, nav.links a.active::after{width:100%;}
 /* Gallery */
 .gallery-intro{display:grid; grid-template-columns:1fr 1fr; gap:28px; margin-bottom:36px;}
 .gallery-intro .g-card{background:var(--charcoal); border:1px solid var(--gunmetal); padding:26px;}
-.gallery-intro .g-card h4{font-family:'Exo 2',sans-serif; color:var(--white); font-size:1rem; margin-bottom:8px;}
+.gallery-intro .g-card h2{font-family:'Exo 2',sans-serif; color:var(--white); font-size:1rem; margin-bottom:8px;}
 .gallery-intro .g-card p{color:var(--silver); font-size:0.9rem; margin:0;}
 .gallery-grid{display:grid; grid-template-columns:repeat(3,1fr); gap:18px;}
 .gallery-grid figure{margin:0; position:relative; overflow:hidden; border:1px solid var(--gunmetal);}
@@ -942,3 +942,7 @@ footer{padding:32px 0 20px;}
 .leader-info{padding:24px 20px;}
 .leader-story p,.leader-family p{font-size:.96rem;line-height:1.7;}
 }
+
+/* Technical refinement: existing responsive image variants and readable accents */
+.leader-info .role,.recent-project-grid .tag,.pull-quote cite,.eyebrow{color:#70caff;}
+@media(max-width:760px){.home-page .hero-photo{background-image:linear-gradient(155deg,rgba(0,111,168,.25),transparent 50%),url('img/gallery-recent-01-mobile-2x.webp');}}
