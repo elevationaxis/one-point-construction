@@ -946,3 +946,9 @@ footer{padding:32px 0 20px;}
 /* Technical refinement: existing responsive image variants and readable accents */
 .leader-info .role,.recent-project-grid .tag,.pull-quote cite,.eyebrow{color:#70caff;}
 @media(max-width:760px){.home-page .hero-photo{background-image:linear-gradient(155deg,rgba(0,111,168,.25),transparent 50%),url('img/gallery-recent-01-mobile-2x.webp');}}
+
+/* Explicit eager hero image; preserve approved crop and overlay. */
+.home-page .hero-photo{background-image:none!important;overflow:hidden;}
+.home-page .hero-photo picture,.home-page .hero-photo img{display:block;width:100%;height:100%;position:absolute;inset:0;object-fit:cover;object-position:center;}
+.home-page .hero-photo::after{content:"";position:absolute;inset:0;background:linear-gradient(90deg,rgba(16,19,23,.6),transparent 40%);pointer-events:none;}
+@media(max-width:760px){.home-page .hero-photo img{object-position:center 32%;}.home-page .hero-photo::after{background:linear-gradient(155deg,rgba(0,111,168,.25),transparent 50%);}}
