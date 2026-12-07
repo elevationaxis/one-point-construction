@@ -952,3 +952,9 @@ footer{padding:32px 0 20px;}
 .home-page .hero-photo picture,.home-page .hero-photo img{display:block;width:100%;height:100%;position:absolute;inset:0;object-fit:cover;object-position:center;}
 .home-page .hero-photo::after{content:"";position:absolute;inset:0;background:linear-gradient(90deg,rgba(16,19,23,.6),transparent 40%);pointer-events:none;}
 @media(max-width:760px){.home-page .hero-photo img{object-position:center 32%;}.home-page .hero-photo::after{background:linear-gradient(155deg,rgba(0,111,168,.25),transparent 50%);}}
+
+/* Accessible interactive brand blue; preserve decorative fleet accents. */
+.btn-primary,.mobile-quote-bar,.home-page .btn-primary,.home-page .mobile-quote-bar{background:#006fa8;color:#fff;}
+.mobile-quote-bar > span,.mobile-quote-bar strong,.mobile-quote-bar strong span{color:#fff;}
+.btn-primary:hover,.btn-primary:focus-visible,.mobile-quote-bar:hover,.mobile-quote-bar:focus-visible,.home-page .btn-primary:hover,.home-page .btn-primary:focus-visible,.home-page .mobile-quote-bar:hover,.home-page .mobile-quote-bar:focus-visible{background:#005b8c;color:#fff;}
+.btn-primary:focus-visible,.mobile-quote-bar:focus-visible{outline:2px solid #fff;outline-offset:3px;}
